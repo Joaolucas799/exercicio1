@@ -1,0 +1,172 @@
+body{
+    margin: 0%;
+    padding: 0;
+
+}
+header{
+    width: 100%;
+} 
+.cima {
+    display: flex;
+    align-items: center;
+    background-color: black;
+    padding: 8px;
+    color: white;
+}
+
+.topo-esquerda,
+.comeco,
+.topo-direita {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+
+.topo-esquerda {
+    justify-content: flex-start;
+}
+
+
+.comeco {
+    justify-content: center;
+    white-space: nowrap;
+}
+
+
+.topo-direita {
+    justify-content: flex-end;
+}
+
+.pequisa {
+    display: flex;
+    flex-direction: row;   
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.pesquisa2 {
+    width: 0;
+    opacity: 0;
+    padding: 6px 0;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    outline: none;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    text-align: center;
+}
+
+.search-container:hover .pesquisa2,
+.pesquisa2:focus {
+    width: 180px;
+    opacity: 1;
+    padding: 6px 10px;
+}
+
+.pesquisa2::placeholder {
+    color: #ccc;
+}
+
+
+
+.redes_sociais {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0%;
+    padding: 0;
+    transition: 0,3s;
+    cursor: pointer;
+}
+
+.redes_sociais li:hover{
+    color: #6b4b4c;
+}
+
+.noele{
+    color: white;
+    font-size: 25px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+   .baixo{
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 5%;
+    background-color:#6b4b4c
+
+}
+
+.baixo2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex:1;
+   
+}
+ .baixo3  {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+     margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family:'Courier New', Courier, monospace;
+    color: white;
+    cursor: pointer;
+      transition: width 0.3s ease;
+ 
+    
+ }
+ 
+ 
+ 
+
+.baixo3 li:hover{
+    color:black
+    
+}
+
+.icones{
+
+    display: flex;          
+    align-items: center;    
+    gap: 20px;               
+    list-style: none;       
+    margin: 0;
+    padding: 0;
+    color: white;
+    cursor: pointer;
+     transition: width 0.3s ease;
+}
+
+.icones:hover{
+    color: black;}
+    
+
+ .banner{
+    background-image: url("2e2a49_db29dbd54f594c648ec3807b118e6718~mv2.avif");
+    width: 100%;
+    height: 100vh;
+    background-position: center 65% 0;
+    margin: 0;
+}
+
